@@ -1,0 +1,18 @@
+.mn-card{
+	background:#fff;
+	border:1px solid #dcdcde;
+	padding:16px;
+	margin:12px 0;
+	border-radius:6px;
+}
+.mn-card h2{
+	margin-top:0;
+}
+.mn-card pre{
+	background:#0b1020;
+	color:#d7e3ff;
+	padding:12px;
+	border-radius:6px;
+	overflow:auto;
+	max-height:260px;
+}
